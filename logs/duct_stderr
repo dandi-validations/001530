@@ -1,0 +1,1057 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:14:31,462 [    INFO] Validating 196 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:14:43,877 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:43,926 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:44,086 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:44,448 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:44,742 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:44,792 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:44,799 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:14:44,967 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:45,485 [    INFO] [1/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211201T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:45,597 [    INFO] [2/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211202T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:45,900 [    INFO] [3/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211209T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:46,382 [    INFO] [4/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211208T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:46,723 [    INFO] [5/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211215T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:46,764 [    INFO] [6/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211207T000000-opto-behavior.nwb: 2 issues
+2026-12-25 14:14:46,780 [    INFO] [7/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211214T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:46,839 [    INFO] [8/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211203T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:50,936 [    INFO] [9/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211206T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:51,716 [    INFO] [10/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211210T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:51,986 [    INFO] [11/196] Optogenetics/PG064-nwb/sub-PG064_ses-20211217T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:52,302 [    INFO] [12/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211209T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:52,877 [    INFO] [13/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211217T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:53,257 [    INFO] [14/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211215T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:53,435 [    INFO] [15/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211214T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:53,652 [    INFO] [16/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211226T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:56,235 [    INFO] [17/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211207T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:57,324 [    INFO] [18/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211225T000000-opto-behavior.nwb: 2 issues
+2026-12-25 14:14:57,357 [    INFO] [19/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211210T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:57,463 [    INFO] [20/196] Optogenetics/PG069-nwb/sub-PG069_ses-20211208T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:58,312 [    INFO] [21/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211225T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:58,457 [    INFO] [22/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211221T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:59,237 [    INFO] [23/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211224T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:14:59,781 [    INFO] [24/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211204T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:01,574 [    INFO] [25/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211209T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:02,803 [    INFO] [26/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211222T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:03,306 [    INFO] [27/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211207T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:03,580 [    INFO] [28/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211205T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:03,882 [    INFO] [29/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211217T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:04,166 [    INFO] [30/196] Optogenetics/PG070-nwb/sub-PG070_ses-20211203T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:04,555 [    INFO] [31/196] Optogenetics/PG070-nwb/sub-PG070_ses-20220110T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:05,068 [    INFO] [32/196] Optogenetics/PG062-nwb/sub-PG062_ses-20211203T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:07,402 [    INFO] [33/196] Optogenetics/PG062-nwb/sub-PG062_ses-20211209T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:08,569 [    INFO] [34/196] Optogenetics/PG062-nwb/sub-PG062_ses-20211208T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:09,318 [    INFO] [35/196] Optogenetics/PG062-nwb/sub-PG062_ses-20220111T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:09,549 [    INFO] [36/196] Optogenetics/PG062-nwb/sub-PG062_ses-20211221T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:09,875 [    INFO] [37/196] Optogenetics/PG062-nwb/sub-PG062_ses-20211202T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:10,445 [    INFO] [38/196] Optogenetics/PG062-nwb/sub-PG062_ses-20220110T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:10,691 [    INFO] [39/196] Optogenetics/PG062-nwb/sub-PG062_ses-20211207T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:11,227 [    INFO] [40/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211217T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:12,697 [    INFO] [41/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211220T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:13,855 [    INFO] [42/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211216T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:14,833 [    INFO] [43/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211218T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:15,499 [    INFO] [44/196] Optogenetics/PG061-nwb/sub-PG061_ses-20220106T000000-opto-behavior.nwb: 2 issues
+2026-12-25 14:15:15,505 [    INFO] [45/196] Optogenetics/PG061-nwb/sub-PG061_ses-20220110T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:15,984 [    INFO] [46/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211207T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:16,279 [    INFO] [47/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211219T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:16,901 [    INFO] [48/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211210T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:18,209 [    INFO] [49/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211203T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:19,420 [    INFO] [50/196] Optogenetics/PG061-nwb/sub-PG061_ses-20211208T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:21,093 [    INFO] [51/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211008T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:21,368 [    INFO] [52/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211012T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:21,857 [    INFO] [53/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211013T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:22,355 [    INFO] [54/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211011T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:22,564 [    INFO] [55/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211020T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:22,907 [    INFO] [56/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211007T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:23,595 [    INFO] [57/196] Optogenetics/PG059-nwb/sub-PG059_ses-20210929T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:24,611 [    INFO] [58/196] Optogenetics/PG059-nwb/sub-PG059_ses-20210928T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:25,812 [    INFO] [59/196] Optogenetics/PG059-nwb/sub-PG059_ses-20211019T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:26,663 [    INFO] [60/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200922T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:27,573 [    INFO] [61/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200913T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:27,971 [    INFO] [62/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200926T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:28,423 [    INFO] [63/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200924T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:28,519 [    INFO] [64/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200923T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:29,359 [    INFO] [65/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200927T000000-opto-behavior.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:30,555 [    INFO] [66/196] Optogenetics/PG021-nwb/sub-PG021_ses-20200925T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:31,905 [    INFO] [67/196] Optogenetics/PG063-nwb/sub-PG063_ses-20211202T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:32,577 [    INFO] [68/196] Optogenetics/PG063-nwb/sub-PG063_ses-20211207T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:33,672 [    INFO] [69/196] Optogenetics/PG063-nwb/sub-PG063_ses-20211203T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:33,794 [    INFO] [70/196] Optogenetics/PG063-nwb/sub-PG063_ses-20211201T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:34,449 [    INFO] [71/196] Optogenetics/PG063-nwb/sub-PG063_ses-20211206T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:34,860 [    INFO] [72/196] Optogenetics/PG067-nwb/sub-PG067_ses-20220109T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:35,150 [    INFO] [73/196] Optogenetics/PG067-nwb/sub-PG067_ses-20211226T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:15:36,215 [    INFO] [74/196] Optogenetics/PG067-nwb/sub-PG067_ses-20211225T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:37,195 [    INFO] [75/196] Optogenetics/PG067-nwb/sub-PG067_ses-20211224T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:38,136 [    INFO] [76/196] Optogenetics/PG067-nwb/sub-PG067_ses-20220108T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:39,056 [    INFO] [77/196] Optogenetics/PG067-nwb/sub-PG067_ses-20211227T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:39,440 [    INFO] [78/196] Optogenetics/PG067-nwb/sub-PG067_ses-20220107T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:39,829 [    INFO] [79/196] Optogenetics/PG067-nwb/sub-PG067_ses-20220111T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:40,402 [    INFO] [80/196] Optogenetics/PG057-nwb/sub-PG057_ses-20210929T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:40,761 [    INFO] [81/196] Optogenetics/PG067-nwb/sub-PG067_ses-20220110T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:41,519 [    INFO] [82/196] Optogenetics/PG057-nwb/sub-PG057_ses-20210930T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:15:42,669 [    INFO] [83/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211012T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:43,457 [    INFO] [84/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211022T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:44,476 [    INFO] [85/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211009T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:44,953 [    INFO] [86/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211102T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:45,461 [    INFO] [87/196] Optogenetics/PG057-nwb/sub-PG057_ses-20210928T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:46,272 [    INFO] [88/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211010T000000-opto-behavior.nwb: 2 issues
+2026-12-25 14:15:46,295 [    INFO] [89/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211008T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:46,828 [    INFO] [90/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211023T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:47,550 [    INFO] [91/196] Optogenetics/PG057-nwb/sub-PG057_ses-20211005T000000-opto-behavior.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:15:57,428 [    INFO] [92/196] Electrophysiology/nwb-behaviour-processed/PG062/sub-PG062_ses-20220207T213136-processed-behavior.nwb: 8 issues
+2026-12-25 14:15:57,885 [    INFO] [93/196] Electrophysiology/nwb-behaviour-processed/PG062/sub-PG062_ses-20220206T200225-processed-behavior.nwb: 7 issues
+2026-12-25 14:15:58,527 [    INFO] [94/196] Electrophysiology/nwb-behaviour-processed/PG083/sub-PG083_ses-20221129T153120-processed-behavior.nwb: 9 issues
+2026-12-25 14:15:58,553 [    INFO] [95/196] Electrophysiology/nwb-behaviour-processed/PG076/sub-PG076_ses-20220502T140636-processed-behavior.nwb: 5 issues
+2026-12-25 14:15:59,072 [    INFO] [96/196] Electrophysiology/nwb-behaviour-processed/PG083/sub-PG083_ses-20221130T230127-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:01,168 [    INFO] [97/196] Electrophysiology/nwb-behaviour-processed/PG085/sub-PG085_ses-20221213T195032-processed-behavior.nwb: 9 issues
+2026-12-25 14:16:01,424 [    INFO] [98/196] Electrophysiology/nwb-behaviour-processed/PG083/sub-PG083_ses-20221125T180851-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:02,181 [    INFO] [99/196] Electrophysiology/nwb-behaviour-processed/PG085/sub-PG085_ses-20221215T222439-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:07,858 [    INFO] [100/196] Electrophysiology/nwb-behaviour-processed/PG030/sub-PG030_ses-20210410T012800-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:10,150 [    INFO] [101/196] Electrophysiology/nwb-behaviour-processed/PG030/sub-PG030_ses-20210407T211250-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:10,967 [    INFO] [102/196] Electrophysiology/nwb-behaviour-processed/PG030/sub-PG030_ses-20210408T223046-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:12,339 [    INFO] [103/196] Electrophysiology/nwb-behaviour-processed/PG085/sub-PG085_ses-20221214T211712-processed-behavior.nwb: 9 issues
+2026-12-25 14:16:12,347 [    INFO] [104/196] Electrophysiology/nwb-behaviour-processed/PG038/sub-PG038_ses-20210317T180556-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:12,841 [    INFO] [105/196] Electrophysiology/nwb-behaviour-processed/PG030/sub-PG030_ses-20210406T164509-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:14,336 [    INFO] [106/196] Electrophysiology/nwb-behaviour-processed/PG038/sub-PG038_ses-20210316T152753-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:14,967 [    INFO] [107/196] Electrophysiology/nwb-behaviour-processed/PG030/sub-PG030_ses-20210405T163808-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:20,587 [    INFO] [108/196] Electrophysiology/nwb-behaviour-processed/PG064/sub-PG064_ses-20220209T222403-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:22,993 [    INFO] [109/196] Electrophysiology/nwb-behaviour-processed/PG064/sub-PG064_ses-20220210T183214-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:27,521 [    INFO] [110/196] Electrophysiology/nwb-behaviour-processed/PG028/sub-PG028_ses-20210319T135422-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:28,267 [    INFO] [111/196] Electrophysiology/nwb-behaviour-processed/PG028/sub-PG028_ses-20210318T163504-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:28,595 [    INFO] [112/196] Electrophysiology/nwb-behaviour-processed/PG084/sub-PG084_ses-20221206T162236-processed-behavior.nwb: 9 issues
+2026-12-25 14:16:29,851 [    INFO] [113/196] Electrophysiology/nwb-behaviour-processed/PG084/sub-PG084_ses-20221208T224009-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:31,485 [    INFO] [114/196] Electrophysiology/nwb-behaviour-processed/PG082/sub-PG082_ses-20221114T163239-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:32,193 [    INFO] [115/196] Electrophysiology/nwb-behaviour-processed/PG084/sub-PG084_ses-20221207T192711-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:33,571 [    INFO] [116/196] Electrophysiology/nwb-behaviour-processed/PG082/sub-PG082_ses-20221113T145317-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:38,978 [    INFO] [117/196] Electrophysiology/nwb-behaviour-processed/PG082/sub-PG082_ses-20221120T182616-processed-behavior.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:39,593 [    INFO] [118/196] Electrophysiology/nwb-behaviour-processed/PG032/sub-PG032_ses-20210711T175822-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:39,685 [    INFO] [119/196] Electrophysiology/nwb-behaviour-processed-raw/PG083/sub-PG083_ses-20221130T230127.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:40,789 [    INFO] [120/196] Electrophysiology/nwb-behaviour-processed/PG032/sub-PG032_ses-20210712T185829-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:40,912 [    INFO] [121/196] Electrophysiology/nwb-behaviour-processed/PG032/sub-PG032_ses-20210715T223447-processed-behavior.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:41,072 [    INFO] [122/196] Electrophysiology/nwb-behaviour-processed-raw/PG083/sub-PG083_ses-20221129T153120.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-25 14:16:43,668 [    INFO] [123/196] Electrophysiology/nwb-behaviour-processed/PG019/sub-PG019_ses-20200904T224847-processed-behavior.nwb: 5 issues
+2026-12-25 14:16:44,510 [    INFO] [124/196] Electrophysiology/nwb-behaviour-processed/PG061/sub-PG061_ses-20220211T222307-processed-behavior.nwb: 8 issues
+2026-12-25 14:16:45,397 [    INFO] [125/196] Electrophysiology/nwb-behaviour-processed/PG019/sub-PG019_ses-20200906T175456-processed-behavior.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:47,618 [    INFO] [126/196] Electrophysiology/nwb-behaviour-processed/PG061/sub-PG061_ses-20220212T233813-processed-behavior.nwb: 8 issues
+2026-12-25 14:16:47,759 [    INFO] [127/196] Electrophysiology/nwb-behaviour-processed-raw/PG083/sub-PG083_ses-20221125T180851.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:51,878 [    INFO] [128/196] Electrophysiology/nwb-behaviour-processed/PG027/sub-PG027_ses-20210403T115220-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:51,946 [    INFO] [129/196] Electrophysiology/nwb-behaviour-processed-raw/PG076/sub-PG076_ses-20220502T140636.avi: OK
+2026-12-25 14:16:52,372 [    INFO] [130/196] Electrophysiology/nwb-behaviour-processed/PG027/sub-PG027_ses-20210404T111739-processed-behavior.nwb: 6 issues
+2026-12-25 14:16:52,512 [    INFO] [131/196] Electrophysiology/nwb-behaviour-processed-raw/PG062/sub-PG062_ses-20220207T213136.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:57,783 [    INFO] [132/196] Electrophysiology/nwb-behaviour-processed-raw/PG083/sub-PG083_ses-20221129T153120-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:16:57,851 [    INFO] [133/196] Electrophysiology/nwb-behaviour-processed-raw/PG062/sub-PG062_ses-20220206T200225.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:16:58,175 [    INFO] [134/196] Electrophysiology/nwb-behaviour-processed-raw/PG083/sub-PG083_ses-20221130T230127-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:16:58,240 [    INFO] [135/196] Electrophysiology/nwb-behaviour-processed-raw/PG085/sub-PG085_ses-20221215T222439.avi: OK
+2026-12-25 14:16:59,556 [    INFO] [136/196] Electrophysiology/nwb-behaviour-processed-raw/PG076/sub-PG076_ses-20220502T140636-processed-behavior-raw.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:17:04,707 [    INFO] [137/196] Electrophysiology/nwb-behaviour-processed-raw/PG062/sub-PG062_ses-20220206T200225-processed-behavior-raw.nwb: 14 issues
+2026-12-25 14:17:05,592 [    INFO] [138/196] Electrophysiology/nwb-behaviour-processed-raw/PG083/sub-PG083_ses-20221125T180851-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:17:05,651 [    INFO] [139/196] Electrophysiology/nwb-behaviour-processed-raw/PG085/sub-PG085_ses-20221213T195032.avi: OK
+2026-12-25 14:17:05,792 [    INFO] [140/196] Electrophysiology/nwb-behaviour-processed-raw/PG085/sub-PG085_ses-20221214T211712.avi: OK
+2026-12-25 14:17:06,025 [    INFO] [141/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210410T012800.avi: OK
+2026-12-25 14:17:06,095 [    INFO] [142/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210407T211250.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:17:11,078 [    INFO] [143/196] Electrophysiology/nwb-behaviour-processed-raw/PG062/sub-PG062_ses-20220207T213136-processed-behavior-raw.nwb: 17 issues
+2026-12-25 14:17:11,210 [    INFO] [144/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210406T164509.avi: OK
+2026-12-25 14:17:11,283 [    INFO] [145/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210405T163808.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:17:20,829 [    INFO] [146/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210406T164509-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:22,456 [    INFO] [147/196] Electrophysiology/nwb-behaviour-processed-raw/PG085/sub-PG085_ses-20221214T211712-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:17:23,262 [    INFO] [148/196] Electrophysiology/nwb-behaviour-processed-raw/PG085/sub-PG085_ses-20221215T222439-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:17:23,632 [    INFO] [149/196] Electrophysiology/nwb-behaviour-processed-raw/PG085/sub-PG085_ses-20221213T195032-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:17:23,695 [    INFO] [150/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210408T223046.avi: OK
+2026-12-25 14:17:23,917 [    INFO] [151/196] Electrophysiology/nwb-behaviour-processed-raw/PG038/sub-PG038_ses-20210317T180556.avi: OK
+2026-12-25 14:17:24,152 [    INFO] [152/196] Electrophysiology/nwb-behaviour-processed-raw/PG038/sub-PG038_ses-20210316T152753.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:17:32,600 [    INFO] [153/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210408T223046-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:32,973 [    INFO] [154/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210410T012800-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:34,259 [    INFO] [155/196] Electrophysiology/nwb-behaviour-processed-raw/PG038/sub-PG038_ses-20210317T180556-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:34,896 [    INFO] [156/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210407T211250-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:35,683 [    INFO] [157/196] Electrophysiology/nwb-behaviour-processed-raw/PG038/sub-PG038_ses-20210316T152753-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:36,249 [    INFO] [158/196] Electrophysiology/nwb-behaviour-processed-raw/PG030/sub-PG030_ses-20210405T163808-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:36,313 [    INFO] [159/196] Electrophysiology/nwb-behaviour-processed-raw/PG064/sub-PG064_ses-20220210T183214.avi: OK
+2026-12-25 14:17:36,449 [    INFO] [160/196] Electrophysiology/nwb-behaviour-processed-raw/PG064/sub-PG064_ses-20220209T222403.avi: OK
+2026-12-25 14:17:36,700 [    INFO] [161/196] Electrophysiology/nwb-behaviour-processed-raw/PG028/sub-PG028_ses-20210319T135422.avi: OK
+2026-12-25 14:17:36,777 [    INFO] [162/196] Electrophysiology/nwb-behaviour-processed-raw/PG028/sub-PG028_ses-20210318T163504.avi: OK
+2026-12-25 14:17:36,851 [    INFO] [163/196] Electrophysiology/nwb-behaviour-processed-raw/PG084/sub-PG084_ses-20221206T162236.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:17:46,501 [    INFO] [164/196] Electrophysiology/nwb-behaviour-processed-raw/PG064/sub-PG064_ses-20220210T183214-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:47,621 [    INFO] [165/196] Electrophysiology/nwb-behaviour-processed-raw/PG064/sub-PG064_ses-20220209T222403-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:47,690 [    INFO] [166/196] Electrophysiology/nwb-behaviour-processed-raw/PG084/sub-PG084_ses-20221208T224009.avi: OK
+2026-12-25 14:17:47,758 [    INFO] [167/196] Electrophysiology/nwb-behaviour-processed-raw/PG084/sub-PG084_ses-20221207T192711.avi: OK
+2026-12-25 14:17:51,083 [    INFO] [168/196] Electrophysiology/nwb-behaviour-processed-raw/PG028/sub-PG028_ses-20210319T135422-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:51,129 [    INFO] [169/196] Electrophysiology/nwb-behaviour-processed-raw/PG028/sub-PG028_ses-20210318T163504-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:17:51,223 [    INFO] [170/196] Electrophysiology/nwb-behaviour-processed-raw/PG082/sub-PG082_ses-20221113T145317.avi: OK
+2026-12-25 14:17:51,296 [    INFO] [171/196] Electrophysiology/nwb-behaviour-processed-raw/PG082/sub-PG082_ses-20221114T163239.avi: OK
+2026-12-25 14:17:51,435 [    INFO] [172/196] Electrophysiology/nwb-behaviour-processed-raw/PG082/sub-PG082_ses-20221120T182616.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:18:03,088 [    INFO] [173/196] Electrophysiology/nwb-behaviour-processed-raw/PG084/sub-PG084_ses-20221206T162236-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:18:05,335 [    INFO] [174/196] Electrophysiology/nwb-behaviour-processed-raw/PG082/sub-PG082_ses-20221114T163239-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:18:06,236 [    INFO] [175/196] Electrophysiology/nwb-behaviour-processed-raw/PG084/sub-PG084_ses-20221208T224009-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:18:06,307 [    INFO] [176/196] Electrophysiology/nwb-behaviour-processed-raw/PG032/sub-PG032_ses-20210712T185829.avi: OK
+2026-12-25 14:18:09,914 [    INFO] [177/196] Electrophysiology/nwb-behaviour-processed-raw/PG082/sub-PG082_ses-20221120T182616-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:18:10,185 [    INFO] [178/196] Electrophysiology/nwb-behaviour-processed-raw/PG084/sub-PG084_ses-20221207T192711-processed-behavior-raw.nwb: 20 issues
+2026-12-25 14:18:10,249 [    INFO] [179/196] Electrophysiology/nwb-behaviour-processed-raw/PG032/sub-PG032_ses-20210715T223447.avi: OK
+2026-12-25 14:18:10,388 [    INFO] [180/196] Electrophysiology/nwb-behaviour-processed-raw/PG032/sub-PG032_ses-20210711T175822.avi: OK
+2026-12-25 14:18:10,537 [    INFO] [181/196] Electrophysiology/nwb-behaviour-processed-raw/PG061/sub-PG061_ses-20220212T233813.avi: OK
+2026-12-25 14:18:10,613 [    INFO] [182/196] Electrophysiology/nwb-behaviour-processed-raw/PG061/sub-PG061_ses-20220211T222307.avi: OK
+2026-12-25 14:18:10,782 [    INFO] [183/196] Electrophysiology/nwb-behaviour-processed-raw/PG082/sub-PG082_ses-20221113T145317-processed-behavior-raw.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:18:17,780 [    INFO] [184/196] Electrophysiology/nwb-behaviour-processed-raw/PG032/sub-PG032_ses-20210712T185829-processed-behavior-raw.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:18:22,164 [    INFO] [185/196] Electrophysiology/nwb-behaviour-processed-raw/PG032/sub-PG032_ses-20210715T223447-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:18:22,254 [    INFO] [186/196] Electrophysiology/nwb-behaviour-processed-raw/PG019/sub-PG019_ses-20200904T224847.avi: OK
+2026-12-25 14:18:22,322 [    INFO] [187/196] Electrophysiology/nwb-behaviour-processed-raw/PG019/sub-PG019_ses-20200906T175456.avi: OK
+2026-12-25 14:18:22,504 [    INFO] [188/196] Electrophysiology/nwb-behaviour-processed-raw/PG032/sub-PG032_ses-20210711T175822-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:18:22,664 [    INFO] [189/196] Electrophysiology/nwb-behaviour-processed-raw/PG027/sub-PG027_ses-20210404T111739.avi: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:18:27,202 [    INFO] [190/196] Electrophysiology/nwb-behaviour-processed-raw/PG061/sub-PG061_ses-20220212T233813-processed-behavior-raw.nwb: 17 issues
+2026-12-25 14:18:27,271 [    INFO] [191/196] Electrophysiology/nwb-behaviour-processed-raw/PG027/sub-PG027_ses-20210403T115220.avi: OK
+2026-12-25 14:18:27,549 [    INFO] [192/196] Electrophysiology/nwb-behaviour-processed-raw/PG061/sub-PG061_ses-20220211T222307-processed-behavior-raw.nwb: 17 issues
+2026-12-25 14:18:28,758 [    INFO] [193/196] Electrophysiology/nwb-behaviour-processed-raw/PG019/sub-PG019_ses-20200906T175456-processed-behavior-raw.nwb: 8 issues
+2026-12-25 14:18:28,882 [    INFO] [194/196] Electrophysiology/nwb-behaviour-processed-raw/PG019/sub-PG019_ses-20200904T224847-processed-behavior-raw.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:158: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['date_of_birth'] = _add_missing_timezone(date_of_birth)
+2026-12-25 14:18:34,940 [    INFO] [195/196] Electrophysiology/nwb-behaviour-processed-raw/PG027/sub-PG027_ses-20210404T111739-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:18:35,472 [    INFO] [196/196] Electrophysiology/nwb-behaviour-processed-raw/PG027/sub-PG027_ses-20210403T115220-processed-behavior-raw.nwb: 11 issues
+2026-12-25 14:18:37,028 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1125
+By severity:
+  ERROR: 357
+  WARNING: 572
+  INFO: 196
+By validator:
+  nwbinspector: 733
+  dandi: 357
+  pynwb: 35
+By standard:
+  N/A: 733
+  DANDI-LAYOUT: 357
+  NWB: 35
+2026-12-25 14:18:37,029 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.14.29Z-4258.log
+2026-12-25 14:18:37,782 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.18.37Z-41951.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
